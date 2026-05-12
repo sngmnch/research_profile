@@ -1,0 +1,12 @@
+{
+  "name": "researcher-portfolio",
+  "version": "1.0.0",
+  "description": "연구자를 위한 전문적인 웹 포트폴리오",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": ["portfolio", "researcher", "cv", "resume"],
+  "author": "Your Name",
+  "license": "MIT"
+}
